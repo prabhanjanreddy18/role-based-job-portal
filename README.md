@@ -1,4 +1,4 @@
-# 💼 Job Portal App
+# 💼 Role Based Job Portal App
 
 A modern, full-stack Job Portal built with the powerful **MERN stack** — enabling both job seekers (students) and recruiters to connect seamlessly. With a clean, animated, and responsive UI, this platform allows users to explore opportunities, post jobs, and manage applications with ease.
 
@@ -81,8 +81,8 @@ The UI is built with **Tailwind CSS** and enhanced with **shadcn/ui** components
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/shubham79a/job-portal.git
-cd job-portal
+git https://github.com/prabhanjanreddy18
+cd role-based-job-portal
 ```
 
 ### 2. Setup Environment Variables
@@ -130,20 +130,6 @@ npm start
 
 ---
 
-
-## 📜 License
-- **This project is open-source and licensed under the MIT License.**
-
----
-
-
 ## 👨‍💻 Author
-- **Made with 💙 by Prabhanjan Reddy**
+- **Made by Prabhanjan Reddy**
 - **🔗 Connect on [LinkedIn](https://www.linkedin.com/in/prabhanjan-reddy-reddy-41b9b3302/)
-
----
-
-
-## 🙌 Contributions
-**Feel free to fork the repo, submit issues, or open a pull request.**
-**Suggestions and contributions are always welcome!**
