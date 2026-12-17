@@ -138,8 +138,8 @@ npm start
 
 
 ## 👨‍💻 Author
-- **Made with 💙 by Shubham**
-- **🔗 Connect on [LinkedIn](https://www.linkedin.com/in/shubham-kumar-894799290/)
+- **Made with 💙 by Prabhanjan Reddy**
+- **🔗 Connect on [LinkedIn](https://www.linkedin.com/in/prabhanjan-reddy-reddy-41b9b3302/)
 
 ---
 
